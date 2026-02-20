@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAOS CREATIVO | MAXIMALISMO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --neon-pink: #ff00ff;
+            --electric-blue: #00f0ff;
+            --acid-green: #ccff00;
+            --deep-black: #0a0a0a;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--deep-black);
+            color: var(--white);
+            font-family: 'Space Mono', monospace;
+            overflow-x: hidden;
+            border: 15px solid var(--acid-green); /* Marco constante */
+        }
+
+        /* Títulos Gigantes */
+        h1 {
+            font-family: 'Archivo Black', sans-serif;
+            font-size: clamp(4rem, 15vw, 12rem);
+            line-height: 0.8;
+            text-transform: uppercase;
+            word-break: break-all;
+            margin: 20px 0;
+            color: var(--white);
+            -webkit-text-stroke: 2px var(--neon-pink);
+        }
+
+        /* Marquesina (Texto en movimiento) */
+        .marquee {
+            background: var(--neon-pink);
+            color: black;
+            padding: 10px 0;
+            font-weight: bold;
+            overflow: hidden;
+            white-space: nowrap;
+            transform: rotate(-2deg);
+            width: 110%;
+            margin-left: -5%;
+            font-size: 1.5rem;
+        }
+
+        .marquee-content {
+            display: inline-block;
+            animation: scroll 10s linear infinite;
+        }
+
+        @keyframes scroll {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+        }
+
+        /* Secciones Superpuestas */
+        .container {
+            padding: 50px 5%;
+            display: flex;
+            flex-direction: column;
+            gap: 100px;
+        }
+
+        .grid-caos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .blob {
+            background: var(--electric-blue);
+            color: black;
+            padding: 40px;
+            border-radius: 50% 20% 70% 30%; /* Forma irregular */
+            aspect-ratio: 1/1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+        }
+
+        .blob:hover {
+            transform: scale(1.1) rotate(5deg);
+            background: var(--acid-green);
+        }
+
+        .blob h2 {
+            font-family: 'Archivo Black', sans-serif;
+            font-size: 2rem;
+        }
+
+        /* Botón "Extra" */
+        .button-max {
+            background: var(--acid-green);
+            color: black;
+            font-family: 'Archivo Black', sans-serif;
+            padding: 20px 40px;
+            font-size: 2rem;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 10px 10px 0 var(--neon-pink);
+            margin-top: 40px;
+            transition: 0.2s;
+        }
+
+        .button-max:active {
+            box-shadow: 0 0 0;
+            transform: translate(10px, 10px);
+        }
+
+        footer {
+            background: var(--white);
+            color: black;
+            padding: 50px;
+            margin-top: 100px;
+            font-size: 1.5rem;
+            text-align: right;
+            clip-path: polygon(0 20%, 100% 0, 100% 100%, 0 100%);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="marquee">
+        <div class="marquee-content">
+            MÁS ES MÁS • ROMPE LAS REGLAS • SIN MIEDO AL COLOR • DISEÑO MAXIMALISTA • 2026 • CREATIVIDAD SIN LÍMITES • MÁS ES MÁS • ROMPE LAS REGLAS • 
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>MAXI<br><span style="color: var(--electric-blue);">MAL</span><br>ISMO</h1>
+            <p style="font-size: 1.5rem; max-width: 500px; background: white; color: black; padding: 10px;">
+                La estética del exceso. Aquí la armonía nace del desorden y la saturación.
+            </p>
+            <a href="#" class="button-max">¡HOLA!</a>
+        </header>
+
+        <section class="grid-caos">
+            <div class="blob" style="background: var(--neon-pink);">
+                <h2>ESTRUCTURA</h2>
+                <p>¿Qué es eso?</p>
+            </div>
+            <div class="blob">
+                <h2>COLOR</h2>
+                <p>A tope.</p>
+            </div>
+            <div class="blob" style="background: var(--acid-green);">
+                <h2>RUIDO</h2>
+                <p>Visual.</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>DISEÑADO POR GEMINI CON MUCHA ADRENALINA.</p>
+        <p>FEBRERO 2026</p>
+    </footer>
+
+</body>
+</html>
